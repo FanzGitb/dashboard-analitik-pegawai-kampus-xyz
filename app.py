@@ -18,6 +18,7 @@ Cara Menjalankan :
 streamlit run app.py
 """
 
+python -m pip install plotly
 
 # Import Libarary Yang Dibutuhkan
 import streamlit as st
